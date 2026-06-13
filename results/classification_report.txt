@@ -1,0 +1,10 @@
+Best Model: Random Forest (Novel)
+==================================================
+              precision    recall  f1-score   support
+
+  Non-Severe       0.70      0.81      0.75     16083
+      Severe       0.73      0.59      0.65     13504
+
+    accuracy                           0.71     29587
+   macro avg       0.71      0.70      0.70     29587
+weighted avg       0.71      0.71      0.71     29587

@@ -1,0 +1,27 @@
+# Environments
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# Data files (excluding folder structure but ignoring the large data files)
+Data/Raw/*
+Data/Processed/*
+!Data/Raw/.gitkeep
+!Data/Processed/.gitkeep
+
+# Large result files
+results/X_features.csv
+results/y_target.csv

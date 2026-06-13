@@ -1,0 +1,46 @@
+================================================================================
+FINAL SUMMARY REPORT - STEROID ADVERSE EFFECTS DATA MINING
+================================================================================
+
+DATASET OVERVIEW:
+----------------------------------------
+Total cases: 147,933
+Severe cases: 67,519 (45.6%)
+Features used: 10
+
+MODEL PERFORMANCE COMPARISON:
+----------------------------------------
+                       Accuracy  Precision  Recall  F1-Score  ROC-AUC
+Decision Tree            0.6712     0.6925  0.5029    0.5827   0.7260
+K-Nearest Neighbors      0.6885     0.6732  0.6172    0.6440   0.7406
+Naive Bayes              0.5909     0.6742  0.2008    0.3094   0.6337
+Logistic Regression      0.6015     0.5948  0.3983    0.4771   0.6402
+Random Forest (Novel)    0.7117     0.7257  0.5923    0.6523   0.7765
+
+BEST MODEL: Random Forest (Novel)
+----------------------------------------
+Accuracy:  0.7117
+Precision: 0.7257
+Recall:    0.5923
+F1-Score:  0.6523
+ROC-AUC:   0.7765
+
+CONFUSION MATRIX (Random Forest):
+----------------------------------------
+True Negatives:  13,059
+False Positives: 3,024
+False Negatives: 5,505
+True Positives:  7,999
+
+TOP FEATURES (by importance):
+----------------------------------------
+1. Country: 0.1859
+2. Reaction Count: 0.1431
+3. Reaction Density: 0.1381
+4. Age-Steroid Interaction: 0.1269
+5. Age: 0.1119
+
+================================================================================
+Report generated for BITS Pilani Dubai Campus - Data Mining Project
+II Semester 2025-26
+================================================================================

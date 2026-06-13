@@ -1,0 +1,6 @@
+,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Decision Tree,0.6712,0.6925,0.5029,0.5827,0.726
+K-Nearest Neighbors,0.6885,0.6732,0.6172,0.644,0.7406
+Naive Bayes,0.5909,0.6742,0.2008,0.3094,0.6337
+Logistic Regression,0.6015,0.5948,0.3983,0.4771,0.6402
+Random Forest (Novel),0.7117,0.7257,0.5923,0.6523,0.7765
